@@ -43,6 +43,18 @@ function Projects() {
                         <a href="https://github.com/krsticc14/serbia-quiz.git" target="_blank">GitHub repository</a>
                     </div>
                 </div>
+
+                <div className="project-card">
+                    <img src={football} alt="Home of Football: Highlights App" />
+                    <h3> My Fourth Project</h3>
+                    <p> This app showcases football highlights from European best leagues. You can access the chosen league by chosing it from responsive navbar and also watch latest trending matches! Data is fetched from an API </p>
+                    <p className="tech">Technologies used: HTML, CSS, React + Vite, JavaScript(ES6)</p>
+
+                    <div className="project-links">
+                        <a href="https://home-of-football-n1ak.vercel.app" target="_blank">Live Demo</a>
+                        <a href="https://github.com/krsticc14/home-of-football.git" target="_blank">GitHub repository</a>
+                    </div>
+                </div>
             </div>
         </section>
     );

@@ -1,6 +1,7 @@
 import bookdiary from "../assets/bookdiary.png";
 import serbiaquiz from "../assets/serbiaquiz.png";
 import weatherapp from "../assets/weatherapp.png";
+import football from "../assets/football.png";
 
 function Projects() {
     return (
